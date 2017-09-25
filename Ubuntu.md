@@ -4,6 +4,18 @@
 
 Symbolic link `ln -s <source_file> <myfile>`
 
+Move `mv <file1> <file2>`
+
+Copy `cp <file1> <file2>`
+
+Remove `rm <filename>`
+
+Remove folder & contents `rm -rf <directory>`
+
+Compare `diff <file1> <file2>`
+
+[Grep](https://github.com/jukka785/survival-guide/wiki/Grep)
+
 ## Initial server setup
 
 Create a new user `adduser seppo`
