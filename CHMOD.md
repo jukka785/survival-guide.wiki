@@ -1,5 +1,3 @@
-# CHMOD
-
 | Permission | File | Directory |
 | ------------- | ------------- | ----- |
 | Read | read a file | list files |
