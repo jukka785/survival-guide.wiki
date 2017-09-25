@@ -20,6 +20,12 @@ Compare `diff <file1> <file2>`
 
 [Grep](https://github.com/jukka785/survival-guide/wiki/Grep)
 
+### Random Putty commands
+
+´Ctrl-A D` Detach from screen
+
+`Ctrl-D` Disconnect
+
 ## Initial server setup
 
 Create a new user `adduser seppo`
