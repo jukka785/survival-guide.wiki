@@ -53,4 +53,4 @@ From home dir
 9. `/channel add -auto <#channel> QuakeNet`
 10. `/set autolog on`, `/set autolog_path <adsadsa>` if you want to change the default path
 11. `/save`, `/exit`, `screen irssi`
-13. post memes
+13. post dank memes
