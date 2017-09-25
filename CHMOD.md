@@ -22,7 +22,7 @@
 
 `stat directory` check permissions
 
-### Summary
+### Memes
 
 `chmod 644` to all files
 
