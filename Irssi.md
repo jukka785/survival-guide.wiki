@@ -1,5 +1,3 @@
-# Irssi
-
 ### My settings
 
 `/network add -autosendcmd "/MSG Q@CServe.quakenet.org AUTH <username> <password>" QuakeNet`
