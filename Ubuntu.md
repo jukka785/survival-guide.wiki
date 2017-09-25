@@ -18,7 +18,9 @@ Open a file in `.ssh` called `authorized_keys` with a text editor `nano ~/.ssh/a
 
 Insert your public key and hit `CTRL-X` to exit, then `y` to save changes that you made
 
-Now restrict the permissions of the authorized_keys file with this command `chmod 600 ~/.ssh/authorized_keys`
+Now restrict the permissions of the authorized_keys file with this command 
+
+`chmod 600 ~/.ssh/authorized_keys`
 
 Type this command once to return to the root user `exit`
 
