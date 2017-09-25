@@ -20,6 +20,8 @@ Compare `diff <file1> <file2>`
 
 [Grep](https://github.com/jukka785/survival-guide/wiki/Grep)
 
+[Chmod](https://github.com/jukka785/survival-guide/wiki/CHMOD)
+
 ### Random Putty commands
 
 `Ctrl-A D` Detach from screen
