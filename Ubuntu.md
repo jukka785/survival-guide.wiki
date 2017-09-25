@@ -1,5 +1,9 @@
 # Ubuntu
 
+### Random Unix commands
+
+Symbolic link `ln -s <source_file> <myfile>`
+
 ## Initial server setup
 
 Create a new user `adduser seppo`
