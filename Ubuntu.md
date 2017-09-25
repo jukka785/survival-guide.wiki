@@ -22,7 +22,7 @@ Compare `diff <file1> <file2>`
 
 ### Random Putty commands
 
-´Ctrl-A D` Detach from screen
+`Ctrl-A D` Detach from screen
 
 `Ctrl-D` Disconnect
 
