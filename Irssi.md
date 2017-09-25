@@ -43,7 +43,7 @@ From home dir
 --------
 
 1. `screen irssi`
-2. `/set theme elite`
+2. `/set theme elite.theme`
 3. `/toggle awl_viewer`
 4. `/format awl_display_header $C|${N}`
 5. `/format awl_display_key $Q $H$C$S`
