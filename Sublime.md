@@ -7,9 +7,6 @@
 	"default_line_ending": "unix",
 	"folder_exclude_patterns":
 	[
-		//".svn",
-		//".git",
-		//".hg",
 		"CVS",
 		"node_modules"		
 	],
