@@ -31,11 +31,11 @@ awl_display_header $C|${N}
 From home dir
 
 1. `cd .irssi/`
-2. `wget https://irssi-import.github.io/themes/elite.theme`
+2. `sudo wget https://irssi-import.github.io/themes/elite.theme`
 3. `sudo mkdir scripts && cd scripts`
 4. `sudo mkdir autorun`
-5. `wget https://scripts.irssi.org/scripts/nm.pl` 
-6. `wget https://scripts.irssi.org/scripts/adv_windowlist.pl`
+5. `sudo wget https://scripts.irssi.org/scripts/nm.pl` 
+6. `sudo wget https://scripts.irssi.org/scripts/adv_windowlist.pl`
 7. `sudo ln -s .irssi/scripts/nm.pl .irssi/scripts/autorun/nm.pl`
 8. `sudo ln -s .irssi/scripts/adv_windowlist.pl .irssi/scripts/autorun/adv_windowlist.pl`
 9. `sudo chmod -R 711 .irssi/scripts/`
