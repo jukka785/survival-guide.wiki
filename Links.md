@@ -8,4 +8,4 @@ https://github.com/kamranahmedse/developer-roadmap/
 
 #### Markdown cheatsheet
 
-https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#tables
+https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
