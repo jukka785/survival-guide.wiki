@@ -63,7 +63,7 @@ Available applications:
 
 `/var/log/nginx/error.log`: Any Nginx errors will be recorded in this log.
 
-### Virtual Blocks
+### Server Blocks
 
 coming  "soon"
 
