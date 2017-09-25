@@ -1,5 +1,3 @@
-# Nginx
-
 ### Install Nginx
 
 `sudo apt-get update`
