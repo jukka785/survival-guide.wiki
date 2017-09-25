@@ -18,6 +18,10 @@
 
 `chmod  777  directory` will set the permissions for all files and sub directories of the directory named directory to read, write and execute for everyone.
 
+`-R` recursively will cause all files and directories within (underneath) the file/directory whose permissions are being changed to take those permissions
+
+`stat directory` check permissions
+
 ### Summary
 
 `chmod 644` to all files
