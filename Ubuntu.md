@@ -1,6 +1,6 @@
 # Ubuntu
 
-### Initial server setup
+## Initial server setup
 
 Create a new user `adduser seppo`
 
@@ -24,7 +24,7 @@ Now restrict the permissions of the authorized_keys file with this command
 
 Type this command once to return to the root user `exit`
 
-#### Disable password authentication
+### Disable password authentication
 
 As **root** or **your new sudo user**, open the SSH daemon configuration
 
@@ -50,7 +50,7 @@ Exit `CTRL-X`, `Y`, `ENTER`
 
 Reload SSH daemon `sudo systemctl reload sshd`
 
-#### Set up timezone
+### Set up timezone
 
 List available timezones `timedatectl list-timezones` `Space` scroll to the next page `b` scroll back a page
 
@@ -58,7 +58,7 @@ Set the desired timezone `sudo timedatectl set-timezone desired_timezone`
 
 Verify `timedatectl`
 
-#### Set up a basic firewall
+### Set up a basic firewall
 
 `sudo ufw app list`
 
@@ -107,3 +107,25 @@ Allow incoming SSH from specific IP or subnet `sudo ufw allow from 15.15.15.0/24
 Allow specific port ranges `sudo ufw allow 6000:6007/tcp`
 
 Block outgoing SMTP Mail `sudo ufw deny out 25`
+
+### CHMOD
+
+| Permission | File | Directory |
+| ------------- | ------------- | ----- |
+| Read | read a file | list files |
+| Write | write a file | create/rename/delete a file |
+| Execute | execute a script | execute/read/write file |
+
+|  | User | Group | World |
+| ------------- | ------------- | ----- | ------ |
+| Read | 4 | 4 | 4 |
+| Write | 2 | 2 | 2 |
+| Execute | 1 | 1 | 1 |
+
+`chmod 777 example.html` will set the file named example in the current directory to read write and execute for everyone
+
+`chmod  755 *.cgi` will set all the files with the extension cgi in the current directory to read write and execute for the user read and execute for the group and world.
+
+`chmod  777  directory` will set the permissions for all files and sub directories of the directory named directory to read, write and execute for everyone.
+
+`chmod 644` is a good choice, which gives the owner read and write rights, but everyone else only read. `chmod 755` for directories
