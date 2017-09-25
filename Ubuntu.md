@@ -1,5 +1,3 @@
-# Ubuntu
-
 ### Random Unix commands
 
 Symbolic link `ln -s <source_file> <myfile>`
