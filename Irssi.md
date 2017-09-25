@@ -51,5 +51,6 @@ From home dir
 7. `/network add -autosendcmd "/MSG Q@CServe.quakenet.org AUTH <username> <password>" QuakeNet`
 8. `/server add -auto -network QuakeNet irc.quakenet.org 6667`
 9. `/channel add -auto <#channel> QuakeNet`
-10. `save`, `exit`, `screen irssi`
-11. post memes
+10. `/set autolog on`, `/set autolog_path <adsadsa>` if you want to change the default path
+11. `save`, `exit`, `screen irssi`
+13. post memes
