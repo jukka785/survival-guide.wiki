@@ -1,5 +1,3 @@
-# Git
-
 ### Generating a new SSH Key
 
 1. Create a new SSH Key `ssh-keygen -t rsa -b 4096 -C "your_email@example.com"`
