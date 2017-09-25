@@ -4,6 +4,8 @@
 
 Symbolic link `ln -s <source_file> <myfile>`
 
+Wget `wget <url>` `wget -O filename.html www.google.com`
+
 Move `mv <file1> <file2>`
 
 Copy `cp <file1> <file2>`
