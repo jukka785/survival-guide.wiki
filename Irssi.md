@@ -8,6 +8,16 @@
 
 `/channel add -auto <#channel> QuakeNet`
 
+```
+awl_display_nokey $N${cumode_space}$H$C$S
+awl_display_key $Q $H$C$S
+awl_display_nokey_visible %2$N${cumode_space}$H$C$S
+awl_display_key_visible %2$Q${cumode_space}$H$C$S
+awl_display_nokey_active %1$N${cumode_space}$H$C$S
+awl_display_key_active %8$Q $H$C$S
+awl_display_header $C|${N}
+```
+
 ### Scripts & Theme
 
 [nm.pl](https://scripts.irssi.org/scripts/nm.pl)
@@ -30,6 +40,8 @@ From home dir
 8. `sudo ln -s .irssi/scripts/adv_windowlist.pl .irssi/scripts/autorun/adv_windowlist.pl`
 9. `sudo chmod -R 711 .irssi/scripts/`
 
+--------
+
 1. `screen irssi`
 2. `/set theme elite`
 3. `/toggle awl_viewer`
@@ -39,4 +51,5 @@ From home dir
 7. `/network add -autosendcmd "/MSG Q@CServe.quakenet.org AUTH <username> <password>" QuakeNet`
 8. `/server add -auto -network QuakeNet irc.quakenet.org 6667`
 9. `/channel add -auto <#channel> QuakeNet`
-10. `save` and `exit`
+10. `save`, `exit`, `screen irssi`
+11. post memes
