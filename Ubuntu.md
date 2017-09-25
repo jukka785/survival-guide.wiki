@@ -18,6 +18,20 @@ Remove folder & contents `rm -rf <directory>`
 
 Compare `diff <file1> <file2>`
 
+```
+$ pwd > pwd.txt 
+$ ls
+pwd.txt
+$ cat pwd.txt
+/home/seppo
+```
+
+```
+$ find . | grep READ
+./Desktop/READINGLIST.txt
+./README.txt
+```
+
 [Grep](https://github.com/jukka785/survival-guide/wiki/Grep)
 
 [Chmod](https://github.com/jukka785/survival-guide/wiki/CHMOD)
