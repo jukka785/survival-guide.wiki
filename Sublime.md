@@ -40,7 +40,7 @@ Open Command Palette `Ctrl + Shift + P`
 
 1. Install `Babel`
 2. Open a file with `.js` or `.jsx` extension
-3. Select `View -> Syntax -> Open all with current extension as... -> Babel -> JavaScript (Babel)
+3. Select `View -> Syntax -> Open all with current extension as... -> Babel -> JavaScript (Babel)`
 
 ### Other Packages
 
