@@ -35,6 +35,10 @@ Undo last commit `git revert` (but keep history and adds new history)
 
 `git push origin master` & `git push origin <branch>`
 
+`git remote add origin <github-uri>`
+
+`git push -u --force origin master`
+
 ### Branching
 
 Create a new branch `git checkout -b feature_x`
