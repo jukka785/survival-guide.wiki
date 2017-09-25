@@ -128,4 +128,44 @@ Block outgoing SMTP Mail `sudo ufw deny out 25`
 
 `chmod  777  directory` will set the permissions for all files and sub directories of the directory named directory to read, write and execute for everyone.
 
-`chmod 644` is a good choice, which gives the owner read and write rights, but everyone else only read. `chmod 755` for directories
+#### Summary
+
+`chmod 644` to all files
+
+`chmod 644` to all .htaccess files
+
+`chmod 644` to all robots.txt files
+
+`chmod 711` to all directories
+
+`chmod 755` to all directories with directory listing (.htaccess Options +Indexes)
+
+`chmod 755` to all directories that users can upload files to, (ex: /uploads/)
+
+### Grep
+
+`-i` ignore the case
+
+`-r` searches directories recursively
+
+`-w` word search
+
+`-A` prints specified N lines after the match
+
+`-B` prints specified N lines before the match
+
+`-C` prints specified N lines before AND after the match
+
+`-v` display all lines NOT matching the specified pattern
+
+`-c` display only a count of matching lines
+
+`-n` precedes each line with the relative line number in the file
+
+#### Examples
+
+`grep -A 3 -i -r "mau mau" irclogs/`
+
+`grep -irw "mau" irclogs/`
+
+`grep -ir -n "miu" irclogs/`
