@@ -39,6 +39,8 @@ Available applications:
 
 `sudo systemctl enable nginx`
 
+Verify configuration syntax `sudo nginx -t`
+
 ### Nginx files and directories
 
 #### Content
