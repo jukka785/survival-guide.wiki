@@ -26,7 +26,9 @@ Type this command once to return to the root user `exit`
 
 #### Disable password authentication
 
-As **root** or **your new sudo user**, open the SSH daemon configuration `sudo nano /etc/ssh/sshd_config`
+As **root** or **your new sudo user**, open the SSH daemon configuration
+
+`sudo nano /etc/ssh/sshd_config`
 
 ```
 sshd_config — Disable password authentication
