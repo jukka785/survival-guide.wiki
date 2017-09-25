@@ -1,5 +1,3 @@
-# Grep
-
 `-i` ignore the case
 
 `-r` searches directories recursively
