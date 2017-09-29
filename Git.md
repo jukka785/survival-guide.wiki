@@ -69,6 +69,10 @@ Last 3 commits `git log -3`
 
 By author `git log --author="Seppo"`
 
+### Checkout
+
+`git log` -> `git checkout <hash>`
+
 ### Random pro tips
 
 #### git revert
