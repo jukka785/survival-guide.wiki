@@ -73,6 +73,10 @@ By author `git log --author="Seppo"`
 
 `git log` -> `git checkout <hash>`
 
+Back to the future `git checkout master`
+
+`git revert --no-commit <hash>..HEAD`
+
 ### Random pro tips
 
 #### git revert
