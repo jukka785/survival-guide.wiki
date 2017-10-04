@@ -40,8 +40,6 @@
 
 | = or
 
-\ . = . (dot)
-
 ## Examples
 
 |             |   |
