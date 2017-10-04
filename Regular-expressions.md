@@ -3,7 +3,6 @@
 |             |   |
 | ------------- |:-------------:|
 | .     | Any character except newline |
-| \. | . (dot) |
 | a      | The character a      |
 | ab | The string ab      |
 | a|b | a or b
@@ -39,6 +38,7 @@
 | (sub)?pat | matches sub or pat |
 
 | = or
+\. = . (dot)
 
 ## Examples
 
